@@ -1,0 +1,124 @@
+.leaderboard-screen {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-y: auto;
+  position: relative;
+}
+
+.leaderboard-card {
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(145deg, rgba(26,34,64,0.97), rgba(30,42,74,0.95));
+  border: 1px solid rgba(255,225,53,0.15);
+  border-radius: 24px;
+  padding: 32px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.lb-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.lb-icon { font-size: 3.5rem; filter: drop-shadow(0 0 20px rgba(255,225,53,0.5)); }
+.lb-title {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.9rem;
+  color: #FFE135;
+  text-shadow: 0 0 20px rgba(255,225,53,0.5);
+  letter-spacing: 0.06em;
+}
+.lb-subtitle { font-size: 0.9rem; font-weight: 700; color: rgba(255,255,255,0.4); }
+
+.lb-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 40px;
+  color: rgba(255,255,255,0.4);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+/* Table */
+.lb-table { display: flex; flex-direction: column; gap: 6px; }
+.lb-table__header {
+  display: grid;
+  grid-template-columns: 60px 1fr 100px 80px;
+  gap: 12px;
+  padding: 8px 16px;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.45rem;
+  color: rgba(255,255,255,0.3);
+  letter-spacing: 0.1em;
+}
+.lb-row {
+  display: grid;
+  grid-template-columns: 60px 1fr 100px 80px;
+  gap: 12px;
+  padding: 12px 16px;
+  background: rgba(255,255,255,0.04);
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.04);
+  align-items: center;
+  transition: background 0.15s;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+.lb-row:hover { background: rgba(255,255,255,0.07); }
+.lb-row--you {
+  background: rgba(0,229,255,0.08) !important;
+  border-color: rgba(0,229,255,0.25) !important;
+}
+.lb-row--top1 { border-color: rgba(255,215,0,0.3) !important; }
+.lb-row--top2 { border-color: rgba(192,192,192,0.2) !important; }
+.lb-row--top3 { border-color: rgba(205,127,50,0.2) !important; }
+
+.lb-rank { font-size: 1.3rem; text-align: center; }
+.lb-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 800;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.lb-you-badge {
+  background: rgba(0,229,255,0.2);
+  color: #00E5FF;
+  border: 1px solid rgba(0,229,255,0.4);
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 0.6rem;
+  font-weight: 900;
+  font-family: 'Press Start 2P', monospace;
+}
+.lb-score {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.7rem;
+  color: #FFE135;
+  text-align: right;
+}
+.lb-time {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: rgba(255,255,255,0.4);
+  text-align: right;
+}
+
+.lb-back-btn { align-self: center; }

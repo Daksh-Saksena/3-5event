@@ -1,0 +1,188 @@
+.victory-screen {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 20px;
+}
+
+/* Confetti */
+.confetti-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+.confetti-piece {
+  position: absolute;
+  top: -20px;
+  animation: confettiFall linear infinite;
+  opacity: 0.9;
+}
+
+/* Card */
+.victory-card {
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(145deg, rgba(26,34,64,0.97), rgba(30,42,74,0.95));
+  border: 2px solid rgba(255,225,53,0.2);
+  border-radius: 28px;
+  padding: 36px 40px;
+  width: 100%;
+  max-width: 560px;
+  box-shadow:
+    0 24px 60px rgba(0,0,0,0.6),
+    0 0 60px rgba(255,225,53,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
+
+/* Trophy */
+.victory-trophy {
+  font-size: 5rem;
+  filter: drop-shadow(0 0 30px rgba(255,225,53,0.7));
+}
+
+/* Title */
+.victory-title-row { width: 100%; }
+.victory-title {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+}
+.cyber-glow {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 1.5rem;
+  color: #00E5FF;
+  text-shadow: 0 0 20px rgba(0,229,255,0.8), 0 0 40px rgba(0,229,255,0.4);
+  letter-spacing: 0.06em;
+}
+.complete-glow {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 1.3rem;
+  color: #FFE135;
+  text-shadow: 0 0 20px rgba(255,225,53,0.8), 0 0 40px rgba(255,225,53,0.4);
+  letter-spacing: 0.06em;
+}
+
+.victory-player {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.75);
+  font-weight: 700;
+}
+.victory-player strong { color: #00E5FF; }
+
+/* Letters */
+.victory-letters {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  padding: 16px 20px;
+  background: rgba(0,0,0,0.2);
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+.victory-letters__label {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.55rem;
+  color: rgba(255,255,255,0.35);
+  letter-spacing: 0.1em;
+}
+.victory-letters__row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.victory-letter {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 1.5rem;
+  background: linear-gradient(135deg, #00E5FF, #9C4DFF);
+  color: white;
+  box-shadow: 0 4px 16px rgba(0,229,255,0.4);
+}
+.victory-password-reveal {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: rgba(255,255,255,0.5);
+}
+.victory-password-reveal strong {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.85rem;
+  color: #9C4DFF;
+  text-shadow: 0 0 10px rgba(156,77,255,0.5);
+}
+
+/* Stats */
+.victory-stats {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.victory-stat {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: rgba(255,255,255,0.04);
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.victory-stat__label { color: rgba(255,255,255,0.55); }
+.victory-stat__value { font-family: 'Nunito', sans-serif; font-weight: 900; }
+
+/* Stars */
+.victory-stars {
+  display: flex;
+  gap: 12px;
+  font-size: 2.5rem;
+}
+.victory-star {
+  display: inline-block;
+  animation: starSparkle 0.6s ease forwards;
+  opacity: 0;
+}
+@keyframes starSparkle {
+  0%   { transform: scale(0) rotate(-30deg); opacity: 0; }
+  60%  { transform: scale(1.3) rotate(5deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+/* Actions */
+.victory-actions {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+.victory-btn { flex: 1; font-size: 0.95rem; }
+
+/* Badge */
+.victory-badge {
+  padding: 10px 24px;
+  background: linear-gradient(135deg, rgba(156,77,255,0.15), rgba(0,229,255,0.15));
+  border: 1px solid rgba(156,77,255,0.3);
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #9C4DFF;
+}

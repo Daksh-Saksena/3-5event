@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="6" fill="#0A0E1A"/>
+  <path d="M16 4 L28 10 L28 22 Q28 28 16 30 Q4 28 4 22 L4 10 Z" fill="#00E5FF" opacity="0.2"/>
+  <path d="M16 6 L26 11.5 L26 21 Q26 26 16 28 Q6 26 6 21 L6 11.5 Z" fill="none" stroke="#00E5FF" stroke-width="1.5"/>
+  <text x="16" y="22" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#00E5FF">CQ</text>
+</svg>

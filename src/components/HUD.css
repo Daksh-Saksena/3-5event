@@ -1,0 +1,117 @@
+.hud {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+  background: rgba(10,14,26,0.97);
+  border-bottom: 1px solid rgba(0,229,255,0.12);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+  z-index: 10;
+  flex-shrink: 0;
+  overflow-x: auto;
+  min-height: 58px;
+}
+.hud::-webkit-scrollbar { height: 3px; }
+
+.hud-logo {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.hud-logo__cyber {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.75rem;
+  color: #00E5FF;
+  text-shadow: 0 0 12px rgba(0,229,255,0.6);
+  letter-spacing: 0.05em;
+}
+.hud-logo__quest {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.75rem;
+  color: #69FF47;
+  text-shadow: 0 0 12px rgba(105,255,71,0.6);
+  letter-spacing: 0.05em;
+}
+
+.hud-divider {
+  width: 1px;
+  height: 34px;
+  background: rgba(255,255,255,0.06);
+  flex-shrink: 0;
+}
+
+.hud-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+.hud-label {
+  font-size: 0.5rem;
+  font-family: 'Press Start 2P', monospace;
+  color: rgba(255,255,255,0.35);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+.hud-value {
+  font-size: 0.9rem;
+  font-family: 'Press Start 2P', monospace;
+  color: white;
+  white-space: nowrap;
+}
+.text-yellow { color: #FFE135 !important; text-shadow: 0 0 10px rgba(255,225,53,0.4); }
+
+.hud-playername {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 800;
+  font-size: 0.85rem;
+  max-width: 90px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Letters row */
+.hud-letters { flex-shrink: 0; }
+.hud-letters__row {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+.letter-badge-sm {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.6rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, #00E5FF, #9C4DFF);
+  color: white;
+  box-shadow: 0 2px 8px rgba(0,229,255,0.3);
+  transition: all 0.3s;
+}
+.letter-badge-sm.empty {
+  background: rgba(255,255,255,0.04);
+  color: rgba(255,255,255,0.2);
+  box-shadow: none;
+  border: 1px dashed rgba(255,255,255,0.1);
+}
+.letter-badge-sm.new {
+  animation: bounceIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+  box-shadow: 0 0 16px rgba(0,229,255,0.7);
+}
+
+/* Actions */
+.hud-actions {
+  margin-left: auto;
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.hud-actions .btn { font-size: 1rem; padding: 6px 10px; }
